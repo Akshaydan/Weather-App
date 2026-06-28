@@ -15,7 +15,8 @@ body {
 }
 
 .container {
-  width: 400px;
+  width: 90%;
+  max-width: 400px;
   height: min-content;
   padding: 28px;
   background: rgb(220, 216, 213);
@@ -134,4 +135,40 @@ input:focus{
 .location-not-there h1{
   color: #6b6b6c;
   margin-bottom: 10px;
+}
+
+@media(max-width:768px){
+.search-box{
+  display: flex;
+  gap: 8px;
+}
+.weather-details{
+  gap: 8px;
+}
+.search-box input {
+  flex: 1;
+  min-width: 0;
+}
+body {
+  align-items: flex-start;
+  padding: 20px 0;
+ 
+}
+.container {
+  margin: 30px auto;
+  padding: 20px;
+}
+.search-box button {
+  flex-shrink: 0;
+}
+}
+@media (max-width: 1024px) {
+  body {
+    align-items: flex-start;
+    padding: 40px 0;
+  }
+
+  .container {
+    margin: 30px auto;
+  }
 }
