@@ -32,13 +32,15 @@ body {
 }
 
 .search-box input {
+  flex: 1;
+  min-width: 0;
   background: hsla(26, 85%, 60%, 0.861);
   font-size: 20px;
-  width: 83%;
   padding: 12px 16px;
   border-radius: 14px;
   color: black;
-  transition:all ease-in-out .3s;
+  transition: all ease-in-out .3s;
+  margin-right: 2px;
 }
 input:focus{
   transform:scale(1.01);
@@ -160,6 +162,12 @@ body {
 }
 .search-box button {
   flex-shrink: 0;
+}
+.weather-details .text {
+  font-size: 14px;
+}
+.weather-details i{
+  font-size: 28px;
 }
 }
 @media (max-width: 1024px) {
